@@ -1,0 +1,5 @@
+# Copy this file to .dev.vars. Never commit .dev.vars.
+# Make a secret with: node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"
+BETTER_AUTH_SECRET=replace-me-with-a-long-random-value
+# The dev branch's address from the Neon console (Connect), with "Connection pooling" off.
+DATABASE_URL=postgresql://user:password@your-branch.example.neon.tech/neondb?sslmode=require
